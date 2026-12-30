@@ -1,0 +1,8 @@
+{
+  "can_read_metadata": true,
+  "can_change_visibility": true,
+  "permissions": {
+    "metadata": "read",
+    "administration": "write"
+  }
+}
