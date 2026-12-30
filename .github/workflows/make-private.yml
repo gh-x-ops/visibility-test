@@ -1,0 +1,19 @@
+name: Make repos private
+
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: Only this account. Empty means every account app-store allows.
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  run:
+    uses: gh-x-ops/visibility/.github/workflows/make-private.yml@main
+    with:
+      account: ${{ inputs.account }}

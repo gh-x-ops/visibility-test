@@ -1,0 +1,19 @@
+name: List public repos
+
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: Only this account. Empty means every account app-store allows.
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  run:
+    uses: gh-x-ops/visibility/.github/workflows/list-public-repos.yml@main
+    with:
+      account: ${{ inputs.account }}
