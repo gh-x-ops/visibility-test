@@ -1,0 +1,20 @@
+name: Verify repos private
+
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: Only this account. Empty means every account app-store allows.
+        type: string
+        default: ''
+
+permissions:
+  actions: read
+  contents: read
+  id-token: write
+
+jobs:
+  run:
+    uses: gh-x-ops/visibility/.github/workflows/verify-private.yml@main
+    with:
+      account: ${{ inputs.account }}
