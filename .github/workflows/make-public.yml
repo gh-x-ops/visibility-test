@@ -7,6 +7,10 @@ on:
         description: Only this account. Empty means every account app-store allows.
         type: string
         default: ''
+      previous_run:
+        description: ID or link of an earlier run whose results to include in the summary.
+        type: string
+        default: ''
 
 permissions:
   actions: read
@@ -18,3 +22,4 @@ jobs:
     uses: gh-x-ops/visibility/.github/workflows/make-public.yml@main
     with:
       account: ${{ inputs.account }}
+      previous_run: ${{ inputs.previous_run }}
