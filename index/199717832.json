@@ -48,6 +48,13 @@
     "full_name": "gh-vis-summary/golf",
     "private": false
   },
+  "hotel": {
+    "id": 1519042316,
+    "node_id": "R_kgDOWoq_DA",
+    "name": "hotel",
+    "full_name": "gh-vis-summary/hotel",
+    "private": false
+  },
   "india": {
     "id": 1519042371,
     "node_id": "R_kgDOWoq_Qw",
